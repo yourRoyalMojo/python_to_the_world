@@ -1,0 +1,105 @@
+#1 Write a function that takes a list of numbers as input then gives you the product of its prime numbers
+
+numbs = [1, 2, 3, 4, 5, 6, 7]
+
+prime_numbs = []
+
+def prime_sum(nums):
+    
+    for num in nums:
+        count = 0
+        for i in range(1, num+1):
+            if num % i == 0:
+                count += 1
+        if count == 2:
+            prime_numbs.append(num)
+    
+    multiple = prime_numbs[0]
+    print(prime_numbs)
+    for i in range(1, len(prime_numbs)):
+        multiple = multiple * prime_numbs[i]
+    
+    print(multiple)
+    
+prime_sum(numbs)
+
+#2 Write a function that multiplies the elements in a list given a list as input
+
+numbs = [1, 2, 3, 4]
+
+def multiply_numbs(nums):
+    
+    multiple = nums[0]
+    
+    for i in range(0, len(nums)):
+        multiple = multiple * nums[i]
+    
+    print(multiple)
+    
+multiply_numbs(numbs)
+
+#3 Write a function that draws a triangle of prime numbers given a list of numbers
+
+range_end = int(input("End? "))
+
+numbs = [i for i in range(1, range_end+1)]
+
+prime_numbs = []
+
+def prime_sum(nums):
+    
+    for num in nums:
+        count = 0
+        for i in range(1, num+1):
+            if num % i == 0:
+                count += 1
+        if count == 2:
+            prime_numbs.append(num)
+    
+ 
+    shape_input = len(prime_numbs)
+    for i in range(0, shape_input):
+        for j in range(i, shape_input):
+            print(prime_numbs[j], end=" ")
+        print()
+        
+prime_sum(numbs)
+
+#4 Write a function that makes pattern of an upside-down right-angled triangle
+
+input = 5
+
+def pattern_maker(height):
+    
+    for i in range(height):
+        for j in range(i, height):
+            print("*", end=" ")
+        print()
+        
+pattern_maker(input)
+
+#5 Write a function that makes pattern of an upside-down right-angled triangle
+
+input = 5
+
+def pattern_maker(height):
+    
+    for i in range(height):
+        for j in range(height, 0, -1):
+            print("*", end=" ")
+        print()
+        
+pattern_maker(input)
+
+6 Check if a string is a palindrome
+
+def is_palindrome():
+
+    s = "racecar"
+
+    if s == s[::-1]:
+      return True 
+    else:
+      return False
+
+print(is_palindrome())
